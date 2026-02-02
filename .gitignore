@@ -1,0 +1,43 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.local/
+
+# Build folders
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Replit / system files
+.replit
+.local/
+*.bin
+# ML Models / Training Outputs
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.pkl
+
+# Data / Artifacts
+artifacts/
+models/
+data/
+
+# Python virtual env
+venv/
+env/
